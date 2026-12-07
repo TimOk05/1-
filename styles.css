@@ -19,6 +19,7 @@ dialog{border:0;color:var(--ink);padding:0;max-height:90dvh}dialog::backdrop{bac
 .hero-intro,.section-heading>p,.project-intro>p:not(.eyebrow),.project-options p,.enquiry-copy>p:not(.eyebrow),.booking-note p,.studio-info>p:not(.eyebrow),address,details p,.draft-dialog>p:not(.eyebrow){font-size:16px}
 nav>a,.site-header nav .button,.hero-actions .text-link,.filters button,.gallery-footer .text-link,.field label,.text-link,.footer-top>div,.draft-dialog>label,summary{font-size:14px}
 .field input,.field select,.field textarea,.draft-dialog textarea{font-size:16px}
+.field input,.field select,.field textarea{border-color:#8a7c96}.enquiry-section :focus-visible{outline-color:#d8bce8}
 .hero-actions{flex-wrap:wrap}.gallery figcaption small,.gallery-hint,.field small,.form-disclaimer,.form-heading>span,.photo-caption>span{font-size:12px}
 .gallery figcaption{flex-wrap:wrap}.hero-main-photo figcaption{font-size:11px}
 @media(max-width:600px){.hero-actions{gap:15px}.hero-actions .button{gap:15px;padding-inline:15px}.gallery figcaption small{font-size:11px}.gallery figcaption>span{font-size:23px}.form-heading>span{font-size:11px}.project-intro h2 br:nth-child(1){display:initial}.large-star{display:none}}
