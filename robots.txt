@@ -1,0 +1,3 @@
+# Preview concept. The HTML noindex directive is intentionally crawlable.
+User-agent: *
+Allow: /

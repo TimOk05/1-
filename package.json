@@ -1,0 +1,19 @@
+{
+  "name": "sadie-g-tattoos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/server.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check script.js && node scripts/check.mjs",
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "description": "Sadie G Tattoos — client website concept in vanilla HTML, CSS and JavaScript",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
