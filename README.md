@@ -27,7 +27,7 @@ Screenshots, traces and results are stored in the OS temporary directory under `
 
 Repository: https://github.com/TimOk05/1-
 
-GitHub Pages workflow `.github/workflows/pages.yml` checks the source, builds `dist/`, runs Chromium tests and deploys only the static output. Enable Pages with build type `workflow`. Expected site path: `https://timok05.github.io/1-/` (publication status is recorded in DEMO-HANDOFF.md).
+Live demo: https://timok05.github.io/1-/ . GitHub Pages is enabled with build type `workflow`. `.github/workflows/pages.yml` checks the source, builds `dist/`, runs Chromium tests and deploys only the static output. Documentation-only commits do not trigger deployment. Verification details are recorded in DEMO-HANDOFF.md.
 
 ## Demo behaviour
 
